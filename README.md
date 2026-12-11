@@ -16,7 +16,6 @@
 class MohamedAkram:
     def __init__(self):
         self.role = "Full-Stack Software Engineer"
-        self.company = "FE Construction GmbH"
         self.education = "MSc Data Science & Big Data"
         self.stack = ["Django", "React", "TypeScript", "PostgreSQL", "Docker"]
         
