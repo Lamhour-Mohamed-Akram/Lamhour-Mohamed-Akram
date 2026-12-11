@@ -6,7 +6,7 @@
 
 ### Full-Stack Software Engineer | Data Science & ML Background
 
-📍 KIEL, Germany
+📍 Germany
 
 ---
 
